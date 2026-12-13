@@ -56,7 +56,7 @@ XeSS steps aside instead of failing:
 Run with `--verbose` and look for:
 
 ```
-Intel XeSS runtime loaded (version 3.0.1).
+Intel XeSS runtime loaded (version 2.0.2).
 Intel XeSS: creating a Vulkan context for 576x324 -> 1152x648.
 ```
 
